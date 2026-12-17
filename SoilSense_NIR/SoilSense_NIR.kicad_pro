@@ -1,0 +1,122 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1
+      },
+      "rules": {
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.6,
+        "min_via_annular_width": 0.15
+      }
+    }
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "libraries": {
+    "pinned_footprint_libs": [
+      "SoilSense_Local"
+    ],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "SoilSense_NIR.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Power",
+        "clearance": 0.25,
+        "track_width": 0.6,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "name": "Analog",
+        "clearance": 0.3,
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "netclass_assignments": {
+      "+5V_USB": "Power",
+      "+3V3_DIG": "Power",
+      "+3V3_ANA": "Analog",
+      "GND": "Power",
+      "LED_SRC_BUS": "Power",
+      "TIA_SUM": "Analog",
+      "VREF_BIAS": "Analog",
+      "TIA_OUT": "Analog",
+      "TIA_OUT_FILT": "Analog"
+    }
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "specctra_dsn": "",
+      "step": "",
+      "vrml": ""
+    }
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "ngspice": {
+      "fix_include_paths": true,
+      "fix_passive_vals": false,
+      "meta": {
+        "version": 0
+      }
+    }
+  },
+  "sheets": [
+    [
+      "55b2c66c-dbe4-57dd-92a0-417b1591367f",
+      ""
+    ],
+    [
+      "49de244f-47a4-5001-9fa3-0839bdb20681",
+      "power.kicad_sch"
+    ],
+    [
+      "2377af6d-10ba-53d4-b31a-2c696f13b1ef",
+      "esp32_controller.kicad_sch"
+    ],
+    [
+      "cfb3de0d-00fd-5a74-89da-0bf41a379430",
+      "as7341_sensor.kicad_sch"
+    ],
+    [
+      "48afa26d-dfd4-5763-9f05-dd40aa203acf",
+      "bpw34_tia_adc.kicad_sch"
+    ],
+    [
+      "ea7406b5-c9b3-5932-b0a0-0f50edc73430",
+      "nir_led_drivers.kicad_sch"
+    ],
+    [
+      "266c8982-f977-5b1d-bcf5-6d7cb19ce2fa",
+      "connectors_tp.kicad_sch"
+    ]
+  ],
+  "text_variables": {}
+}

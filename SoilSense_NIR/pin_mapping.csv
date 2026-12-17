@@ -1,0 +1,43 @@
+Board,Header_Pin,Silk_Label,Net_Name,Direction,Connected_To,Notes
+ESP32_DevKitV1_30P,J1_L-1,EN,NC,Input,Unconnected,Reset (internal pull-up)
+ESP32_DevKitV1_30P,J1_L-2,VP (GPIO36),NC,Input-Only,Unconnected,Spare ADC1_CH0
+ESP32_DevKitV1_30P,J1_L-3,VN (GPIO39),NC,Input-Only,Unconnected,Spare ADC1_CH3
+ESP32_DevKitV1_30P,J1_L-4,D34,NC,Input-Only,Unconnected,Spare (BPW34 read on 16-bit ADS1115)
+ESP32_DevKitV1_30P,J1_L-5,D35,NC,Input-Only,Unconnected,Spare ADC1_CH7
+ESP32_DevKitV1_30P,J1_L-6,D32,LED_940_CTRL,Digital Out,R_G4 (100R) -> Q4 Gate (940nm TSAL6200),Clean GPIO
+ESP32_DevKitV1_30P,J1_L-7,D33,LED_WHT_CTRL,Digital Out,R_G5 (100R) -> Q5 Gate (45-deg White 158563450),Clean GPIO
+ESP32_DevKitV1_30P,J1_L-8,D25,LED_740_CTRL,Digital Out,R_G1 (100R) -> Q1 Gate (740nm MTE1074N1-R),Clean GPIO
+ESP32_DevKitV1_30P,J1_L-9,D26,LED_850_CTRL,Digital Out,R_G2 (100R) -> Q2 Gate (850nm TSHG6400),Clean GPIO
+ESP32_DevKitV1_30P,J1_L-10,D27,LED_890_CTRL,Digital Out,R_G3 (100R) -> Q3 Gate (890nm TSHF5410),Clean GPIO
+ESP32_DevKitV1_30P,J1_L-11,D14,NC,Unassigned,Unconnected,Avoided (MTMS boot PWM glitch)
+ESP32_DevKitV1_30P,J1_L-12,D12,NC,Unassigned,Unconnected,Avoided (boot-fail strapping pin)
+ESP32_DevKitV1_30P,J1_L-13,D13,NC,Unassigned,Unconnected,Spare GPIO
+ESP32_DevKitV1_30P,J1_L-14,GND,GND,Power,Common Star Ground,Ground reference
+ESP32_DevKitV1_30P,J1_L-15,VIN,+5V_USB,Power Out,USB-powered 5V rail (~4.7V) to U3 LDO + LED bank,POWER VIA USB ONLY - NO EXTERNAL 5V HERE
+ESP32_DevKitV1_30P,J1_R-1,D23,NC,Unassigned,Unconnected,Spare SPI MOSI
+ESP32_DevKitV1_30P,J1_R-2,D22,I2C_SCL,I2C Clock,AS7341 SCL + ADS1115 SCL,Pull-ups provided by sensor/ADC modules (~5k eff)
+ESP32_DevKitV1_30P,J1_R-3,TX0 (GPIO1),NC,UART0,USB-UART onboard,Serial CSV output & debug
+ESP32_DevKitV1_30P,J1_R-4,RX0 (GPIO3),NC,UART0,USB-UART onboard,Serial command input
+ESP32_DevKitV1_30P,J1_R-5,D21,I2C_SDA,I2C Data,AS7341 SDA + ADS1115 SDA,Pull-ups provided by sensor/ADC modules (~5k eff)
+ESP32_DevKitV1_30P,J1_R-6,D19,STAT_LED,Digital Out,R_STAT (330R) -> D_STAT -> GND,Field status LED (~4mA)
+ESP32_DevKitV1_30P,J1_R-7,D18,BTN_SCAN,Digital In,SW1 -> GND (+ 100nF debounce),Enable INPUT_PULLUP; short=scan hold=cal
+ESP32_DevKitV1_30P,J1_R-8,D5,NC,Unassigned,Unconnected,Avoided (strapping pin)
+ESP32_DevKitV1_30P,J1_R-9,TX2 (GPIO17),ADS_RDY,Digital In,ADS1115 ALERT/RDY,Optional conversion-ready interrupt
+ESP32_DevKitV1_30P,J1_R-10,RX2 (GPIO16),AS7341_INT,Digital In,AS7341 INT,Optional active-low interrupt
+ESP32_DevKitV1_30P,J1_R-11,D4,NC,Unassigned,Unconnected,Spare GPIO
+ESP32_DevKitV1_30P,J1_R-12,D2,NC,Unassigned,Unconnected,Onboard LED / strapping - avoided
+ESP32_DevKitV1_30P,J1_R-13,D15,NC,Unassigned,Unconnected,Avoided (strapping pin)
+ESP32_DevKitV1_30P,J1_R-14,GND,GND,Power,Common Star Ground,Ground reference
+ESP32_DevKitV1_30P,J1_R-15,3V3,+3V3_DIG,Power Out,AS7341 VIN ONLY,Digital 3.3V - DO NOT tie to +3V3_ANA
+ADS1115_Module,Pin 1,VDD,+3V3_ANA,Power In,U3 MCP1700-3302E VOUT,Quiet analog 3.3V rail
+ADS1115_Module,Pin 2,GND,GND,Power,Analog Star Ground,Ground reference
+ADS1115_Module,Pin 3,SCL,I2C_SCL,I2C Clock,ESP32 D22,100kHz I2C
+ADS1115_Module,Pin 4,SDA,I2C_SDA,I2C Data,ESP32 D21,100kHz I2C
+ADS1115_Module,Pin 5,ADDR,GND,Digital In,GND,Sets I2C address to 0x48 (no conflict w/ 0x39)
+ADS1115_Module,Pin 6,ALRT,ADS_RDY,Digital Out,ESP32 GPIO17,Optional conversion ready
+ADS1115_Module,Pin 7,A0,TIA_OUT_FILT,Analog In,R_OUT1 (1k) / C_OUT3 (100nF) <- MCP6002 OUTA,Differential + input (AIN0-AIN1)
+ADS1115_Module,Pin 8,A1,VREF_BIAS,Analog In,MCP6002 OUTB (0.254V buffered),Differential - input (subtracts offset in HW)
+ADS1115_Module,Pin 9,A2,LED_ISENSE,Analog In,LED_SRC_BUS across 10R 1% 0.5W R_SENSE,Measures exact LED current (10mV/mA)
+ADS1115_Module,Pin 10,A3,NTC_TEMP,Analog In,10k NTC / 10k 1% divider on +3V3_ANA,Optical-head temperature
+Optical_Harness_J_HEAD,1-10,J_HEAD (2x5),Signals,Interconnect,1:+3V3_ANA 2:+3V3_DIG 3:GND 4:I2C_SDA 5:I2C_SCL 6:AS7341_INT 7:TIA_OUT_FILT 8:VREF_BIAS 9:NTC_TEMP 10:GND,Mainboard <-> Optical Head analog+I2C harness
+Optical_Harness_J_LEDS,1-10,J_LEDS (2x5),LED Pairs,Interconnect,1/2:LED1_A/K(740) 3/4:LED2_A/K(850) 5/6:LED3_A/K(890) 7/8:LED4_A/K(940) 9/10:LED5_A/K(WHT),Mainboard R_LEDx/Qx <-> Optical Head LEDs

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SoilSense_Local")(type "KiCad")(uri "${KIPRJMOD}/SoilSense_Local.pretty")(options "")(descr "Local SoilSense NIR footprints"))
+)
