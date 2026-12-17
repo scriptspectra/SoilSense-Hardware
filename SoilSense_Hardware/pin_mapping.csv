@@ -1,0 +1,39 @@
+ESP32_Header,Header_Pin,ESP32_Signal,Net_Name,Direction,Connected_To,Notes
+J2,1,3V3,+3V3_DIG,Power Out,AS7341 VIN (J_AS7341 Pin 1),Digital 3.3V from DevKit onboard AMS1117; DO NOT connect to +3V3_ANA
+J2,2,EN,NC,Input,Unconnected (internal pull-up),Reset / Chip Enable
+J2,3,VP / GPIO36,NC,Input-Only,Unconnected,Spare ADC1_CH0
+J2,4,VN / GPIO39,NC,Input-Only,Unconnected,Spare ADC1_CH3
+J2,5,GPIO34,TIA_ADC_IN,Analog In (ADC1_CH6),R_OUT (1k) / C_OUT (100nF) <- MCP6002 OUTA,Verified input-only; no internal PU/PD; works with Wi-Fi
+J2,6,GPIO35,NC,Input-Only,Unconnected,Spare ADC1_CH7
+J2,7,GPIO32,LED_940_CTRL,Digital Out,R_G4 (100R) -> Q4 (AO3400A Gate) for 940nm TSAL6200,Clean GPIO
+J2,8,GPIO33,LED_WHT_CTRL,Digital Out,R_G5 (100R) -> Q5 (AO3400A Gate) for 45-deg White 158563450,Clean GPIO
+J2,9,GPIO25,LED_740_CTRL,Digital Out,R_G1 (100R) -> Q1 (AO3400A Gate) for 740nm MTE1074N1-R,Clean GPIO
+J2,10,GPIO26,LED_850_CTRL,Digital Out,R_G2 (100R) -> Q2 (AO3400A Gate) for 850nm TSHG6400,Clean GPIO
+J2,11,GPIO27,LED_890_CTRL,Digital Out,R_G3 (100R) -> Q3 (AO3400A Gate) for 890nm TSHF5410,Clean GPIO
+J2,12,GPIO14,NC,Unassigned,Unconnected,Avoided (MTMS boot PWM glitch)
+J2,13,GPIO12,NC,Unassigned,Unconnected,Avoided (strapping pin - boot fail if pulled high)
+J2,14,GND,GND,Power,Common Star Ground,Ground reference
+J2,15,GPIO13,NC,Unassigned,Unconnected,Spare GPIO
+J2,16,GPIO9,NC,Reserved,Unconnected,Internal SPI Flash - DO NOT USE
+J2,17,GPIO10,NC,Reserved,Unconnected,Internal SPI Flash - DO NOT USE
+J2,18,GPIO11,NC,Reserved,Unconnected,Internal SPI Flash - DO NOT USE
+J2,19,5V,+5V_PROT,Power In,D1 Cathode (+5V_PROT rail),External regulated 5V via F1 + D1
+J3,1,GND,GND,Power,Common Star Ground,Ground reference
+J3,2,GPIO23,NC,Unassigned,Unconnected,Spare GPIO
+J3,3,GPIO22,I2C_SCL,I2C Clock,AS7341 SCL (J_AS7341 Pin 3),Pull-up provided by Adafruit AS7341 breakout (10k)
+J3,4,TX / GPIO1,NC,UART0,USB-UART onboard,Debug serial
+J3,5,RX / GPIO3,NC,UART0,USB-UART onboard,Debug serial
+J3,6,GPIO21,I2C_SDA,I2C Data,AS7341 SDA (J_AS7341 Pin 4),Pull-up provided by Adafruit AS7341 breakout (10k)
+J3,7,GND,GND,Power,Common Star Ground,Ground reference
+J3,8,GPIO19,AS7341_INT,Digital In,AS7341 INT (J_AS7341 Pin 5),Optional active-low interrupt (enable internal pull-up in FW)
+J3,9,GPIO18,NC,Unassigned,Unconnected,Spare clean GPIO
+J3,10,GPIO5,NC,Unassigned,Unconnected,Strapping pin - avoided
+J3,11,GPIO17,NC,Unassigned,Unconnected,Spare UART2 TX
+J3,12,GPIO16,NC,Unassigned,Unconnected,Spare UART2 RX
+J3,13,GPIO4,NC,Unassigned,Unconnected,Spare GPIO
+J3,14,GPIO0,NC,Reserved,Unconnected,Boot strapping pin - avoided
+J3,15,GPIO2,NC,Reserved,Unconnected,Boot strapping pin - avoided
+J3,16,GPIO15,NC,Reserved,Unconnected,Boot strapping pin - avoided
+J3,17,GPIO8,NC,Reserved,Unconnected,Internal SPI Flash - DO NOT USE
+J3,18,GPIO7,NC,Reserved,Unconnected,Internal SPI Flash - DO NOT USE
+J3,19,GPIO6,NC,Reserved,Unconnected,Internal SPI Flash - DO NOT USE

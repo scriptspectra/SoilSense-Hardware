@@ -1,0 +1,34 @@
+Ref,Qty,PartNumber,Manufacturer,Description,Package,EstUnitPriceUSD,EstSubtotalUSD,PriceStatus,Supplier,SourceURL
+J2/J3,1,ESP32-DEVKITC-32E,Espressif,Official ESP32-DevKitC V4 (38-pin),2x19 0.1in Module,10.00,10.00,VERIFIED,DigiKey,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810
+J_AS7341,1,4698,Adafruit,AS7341 10-Ch Multispectral Breakout (STEMMA QT),Breakout Module,18.95,18.95,VERIFIED,Adafruit/DigiKey,https://www.adafruit.com/product/4698
+D_PD1,1,BPW34,Vishay,Silicon PIN Photodiode 400-1100nm 7.5mm2,DIL-2 THT,1.82,1.82,VERIFIED,DigiKey,https://www.vishay.com/en/product/81521/
+U2,1,MCP6002-I/P,Microchip,Dual Rail-to-Rail CMOS Op-Amp 1MHz 1pA IB,PDIP-8,0.48,0.48,VERIFIED,DigiKey,https://www.microchip.com/en-us/product/mcp6002
+U3,1,MCP1700-3302E/TO,Microchip,3.3V 250mA Low-Iq LDO Regulator,TO-92,0.51,0.51,VERIFIED,DigiKey/Mouser,https://www.microchip.com/en-us/product/mcp1700
+Q1-Q5,5,AO3400A,Alpha & Omega / UMW,30V 5.7A Logic-Level N-Ch MOSFET,SOT-23,0.44,2.20,VERIFIED,DigiKey,https://www.aosmd.com/res/datasheets/AO3400A.pdf
+D_LED1,1,MTE1074N1-R,Marktech,740nm Far-Red LED 50mA Max,5mm THT,5.23,5.23,VERIFIED,DigiKey,https://marktechopto.com/products/mte1074n1-r/
+D_LED2,1,TSHG6400,Vishay,850nm High-Speed IR LED +-27deg 100mA,5mm THT,1.54,1.54,VERIFIED,DigiKey,https://www.vishay.com/en/product/84636/
+D_LED3,1,TSHF5410,Vishay,890nm High-Speed IR LED +-27deg 100mA,5mm THT,0.74,0.74,VERIFIED,DigiKey,https://www.vishay.com/en/product/81303/
+D_LED4,1,TSAL6200,Vishay,940nm High-Power IR LED +-17deg 100mA,5mm THT,0.50,0.50,VERIFIED,DigiKey,https://www.vishay.com/en/product/81010/
+D_LED5,1,158563450,Wurth Elektronik,High-CRI (~85) White LED 45-deg Visible Illuminator,5630 SMD,0.53,0.53,VERIFIED,DigiKey,https://www.we-online.com/en/components/products/WL-SWTP
+D1,1,1N5819,Vishay/ON Semi,40V 1A Schottky Reverse-Polarity Diode,DO-41 THT,0.35,0.35,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+F1,1,MF-MSMF050,Bourns (or equiv),500mA Hold Resettable PTC Polyfuse,1206 SMD,0.45,0.45,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_LED1,1,150R 1% 1/4W,Generic Metal Film,740nm LED Current-Limiting Resistor,Axial 1/4W,0.10,0.10,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_LED2-4,3,68R 1% 1/2W,Generic Metal Film,850/890/940nm LED Current-Limiting Resistors,Axial 1/2W,0.15,0.45,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_LED5,1,82R 1% 1/4W,Generic Metal Film,45-deg White LED Current-Limiting Resistor,Axial 1/4W,0.10,0.10,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_G1-5,5,100R 1% 1/4W,Generic Metal Film,MOSFET Gate Series Resistors,Axial 1/4W,0.10,0.50,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_PD1-5,5,100k 1% 1/4W,Generic Metal Film,MOSFET Gate Pulldown Resistors,Axial 1/4W,0.10,0.50,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_F1,1,100k 1% 1/4W (PROV),Generic Metal Film,TIA Feedback Resistor (Bench-Tunable 47k-470k),Axial 1/4W,0.10,0.10,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_REF1,1,120k 1% 1/4W,Generic Metal Film,VREF Divider Upper Resistor,Axial 1/4W,0.10,0.10,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_REF2,1,10k 1% 1/4W,Generic Metal Film,VREF Divider Lower Resistor,Axial 1/4W,0.10,0.10,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+R_OUT1,1,1.0k 1% 1/4W,Generic Metal Film,ADC RC Anti-Aliasing Series Resistor,Axial 1/4W,0.10,0.10,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+C_F1,1,100pF 50V C0G/NP0,Generic Ceramic,TIA Stability Feedback Capacitor,Radial 2.5mm,0.20,0.20,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+C_IN1/OUT1,2,1uF 16V X7R,Generic Ceramic,MCP1700 Mandatory Input/Output Caps,Radial 2.5mm,0.20,0.40,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+C_REF/AS1/U2A/OUT3/LED2,5,100nF 50V X7R,Generic Ceramic,Decoupling & Anti-Aliasing Capacitors,Radial 2.5mm,0.15,0.75,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+C_OUT2/U2B/LED1,3,10uF 16V,Generic Electrolytic/X5R,Bulk Rail Decoupling Capacitors,Radial 2.0mm,0.20,0.60,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+C_BULK,1,100uF 16V,Generic Electrolytic,5V Input Bulk Storage Capacitor,Radial 2.5mm,0.25,0.25,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+J_PWR,1,2-Pin 5.08mm Terminal,Generic,External 5V Power Input Screw Terminal,P5.08mm,0.50,0.50,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+Headers,1,Header Kit,Generic,2x 1x19 Female + 1x6 Female + 2x5 Optical Header,2.54mm THT,3.00,3.00,ESTIMATED_UNVERIFIED,DigiKey/Mouser,TBD
+PCB,1,2-Layer 85x65mm FR4,JLCPCB (5pcs base),Prototype PCB (excl. shipping),2-Layer 1.6mm,4.00,4.00,VERIFIED_BASE,JLCPCB,https://jlcpcb.com/
+PWR_SUP,1,5V 2A Regulated Supply,Generic,External 5V Adapter or USB Power Bank,External,8.00,8.00,ESTIMATED_UNVERIFIED,Local/Online,TBD
+MECH,1,3D-Printed Chamber,Student Print,Matte-Black PLA Chamber + Baffles + Sample Holders,3D Print,7.50,7.50,ESTIMATED_UNVERIFIED,Local,TBD
+REF_WHT,1,White PTFE Sheet 2-3mm,Generic,Diffuse Reflectance Reference (or matte white cardstock $0.50),50x50mm,5.00,5.00,ESTIMATED_UNVERIFIED,Local/Online,TBD
